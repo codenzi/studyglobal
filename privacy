@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taktik - Gizlilik Politikası</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 920px;
+            margin: 30px auto;
+            padding: 48px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        h1 {
+            color: #1a202c;
+            border-bottom: 3px solid #e2e8f0;
+            padding-bottom: 15px;
+            margin-bottom: 10px;
+            font-size: 26px;
+        }
+        h2 {
+            color: #2d3748;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            font-size: 18px;
+            border-left: 4px solid #667eea;
+            padding-left: 12px;
+        }
+        h3 {
+            color: #4a5568;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul {
+            margin-left: 20px;
+            padding-left: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: #2d3748;
+            font-weight: 600;
+        }
+        .info-box {
+            background-color: #ebf8ff;
+            border: 1px solid #bee3f8;
+            border-left: 4px solid #4299e1;
+            border-radius: 6px;
+            padding: 15px 18px;
+            margin: 20px 0;
+        }
+        .warning-box {
+            background-color: #fffaf0;
+            border: 1px solid #fbd38d;
+            border-left: 4px solid #ed8936;
+            border-radius: 6px;
+            padding: 15px 18px;
+            margin: 20px 0;
+        }
+        .contact-info {
+            background-color: #f7fafc;
+            padding: 24px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            margin-top: 40px;
+            text-align: center;
+        }
+        a {
+            color: #4299e1;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .date-info {
+            font-size: 0.85em;
+            color: #718096;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 14px;
+        }
+        th {
+            background-color: #edf2f7;
+            padding: 10px 14px;
+            text-align: left;
+            font-weight: 600;
+            color: #2d3748;
+            border: 1px solid #e2e8f0;
+        }
+        td {
+            padding: 10px 14px;
+            border: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+        tr:nth-child(even) td {
+            background-color: #f7fafc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GİZLİLİK POLİTİKASI (AYDINLATMA METNİ)</h1>
+        <p class="date-info"><strong>Son Güncelleme:</strong> 19 Haziran 2026 &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 19 Haziran 2026</p>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>1. VERİ SORUMLUSU VE GİRİŞ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>
+            6698 Sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve ilgili mevzuat uyarınca, <strong>Codenzi Labs</strong> ("biz", "bize" veya "bizim") olarak "Veri Sorumlusu" sıfatıyla, kullanıcılarımızın gizliliğine ve kişisel verilerinin korunmasına önem veriyoruz.
+        </p>
+        <p>
+            Bu Gizlilik Politikası, <strong>Taktik</strong> mobil uygulamasını ("Uygulama") kullandığınızda kişisel bilgilerinizin nasıl toplandığını, işlendiğini, saklandığını ve korunduğunu açıklamaktadır.
+        </p>
+        <p>
+            <strong>Veri Sorumlusu:</strong> Codenzi Labs<br>
+            <strong>E-posta:</strong> <a href="mailto:codenzilabs@gmail.com">codenzilabs@gmail.com</a>
+        </p>
+
+        <div class="warning-box">
+            <strong>13-17 Yaş Arası Kullanıcılar İçin Önemli Uyarı:</strong><br>
+            Uygulamamız <strong>13 yaş ve üzeri</strong> kullanıcılara yöneliktir. 13 yaşın altındaki çocuklardan bilerek veri toplamıyoruz. 13-17 yaş arası iseniz bu politikayı bir ebeveyn veya yasal vasinizle birlikte okumanızı tavsiye ederiz.
+        </div>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>2. TOPLANAN KİŞİSEL VERİLER</h2>
+        <!-- ─────────────────────────────────────── -->
+
+        <h3>2.1. Doğrudan Sağladığınız Bilgiler</h3>
+        <ul>
+            <li><strong>Kimlik ve İletişim:</strong> Ad, soyad, kullanıcı adı, e-posta adresi.</li>
+            <li><strong>Profil Tercihleri:</strong> Cinsiyet (isteğe bağlı), doğum tarihi (iOS'ta isteğe bağlı), öğrenme hedefi, hazırlandığınız sınav türü, avatar stili ve karakter tohumu (seed).</li>
+            <li><strong>Üçüncü Taraf Kimlik Bilgisi:</strong> Google veya Apple ile giriş yapılması hâlinde bu platformlardan gelen ad, soyad ve e-posta bilgisi.</li>
+        </ul>
+
+        <h3>2.2. Otomatik Olarak Toplanan Veriler</h3>
+
+        <h4 style="color:#4a5568; margin:16px 0 6px;">Kullanım ve Etkinlik Verileri</h4>
+        <ul>
+            <li><strong>Çalışma Oturumları:</strong> Pomodoro / odak seanslarının başlangıç-bitiş zamanları ve süresi (saniye cinsinden).</li>
+            <li><strong>Günlük Aktivite Takibi:</strong> Günlük ziyaret zaman damgaları, odak dakikaları, tamamlanan görev ve görevler.</li>
+            <li><strong>Akademik Performans:</strong> Çözülen soru sayısı, doğru/yanlış oranı, deneme sınavı sonuçları, konu bazlı başarı oranları, haftalık performans raporları.</li>
+            <li><strong>İçerik Etkileşimi:</strong> Tamamlanan atölyeler/kurslar, kaydedilen içerikler, dinleme sayıları, oluşturulan zihin haritaları.</li>
+            <li><strong>Sosyal Aktivite:</strong> Takip edilen ve takipçi listeleri, kullanıcı arama geçmişi, liderlik tablosu sıralaması.</li>
+            <li><strong>Başarı ve Rozetler:</strong> Kazanılan rozetler, tamamlanan görev zincirleri (streak), bağlılık puanı (engagement score), zorluk faktörü.</li>
+        </ul>
+
+        <h4 style="color:#4a5568; margin:16px 0 6px;">Cihaz ve Teknik Veriler</h4>
+        <ul>
+            <li><strong>Anonim Cihaz Tanımlayıcı:</strong> Cihaza özgü bir kimlik, SHA-256 algoritması ile hashlenerek (geri döndürülemez biçimde) saklanır; ham cihaz kimliğiniz asla saklanmaz.</li>
+            <li><strong>Cihaz Bilgisi:</strong> Cihaz markası ve modeli, işletim sistemi sürümü (Android API seviyesi veya iOS sürümü), uygulama sürümü ve derleme numarası.</li>
+            <li><strong>Ağ Durumu:</strong> İnternet bağlantısı tipi (wifi / mobil veri) — yalnızca içerik yükleme kalitesini optimize etmek amacıyla.</li>
+            <li><strong>Bildirim Tokeni:</strong> Firebase Cloud Messaging (FCM) tokeni, anlık bildirim gönderilebilmesi için saklanır.</li>
+        </ul>
+
+        <h4 style="color:#4a5568; margin:16px 0 6px;">Kilitlenme ve Hata Verileri</h4>
+        <ul>
+            <li><strong>Firebase Crashlytics:</strong> Uygulama çöküşleri ve hataları otomatik olarak raporlanır. Bu raporlar kişisel içerik verileri barındırmaz; hata türü, yığın izi (stack trace) ve cihaz bilgisini içerir. Geliştirme (debug) modunda devre dışıdır.</li>
+        </ul>
+
+        <h3>2.3. Yapay Zeka (AI) Hizmetlerine Gönderilen Veriler</h3>
+        <p>
+            Uygulamadaki AI destekli özellikler (soru çözme, atölye oluşturma, podcast üretimi, zihin haritası, motivasyon koçu) Google Gemini API'si aracılığıyla çalışır. Bu özellikler kullanıldığında aşağıdaki veriler Google'ın sunucularına iletilir:
+        </p>
+        <ul>
+            <li>Çalışma konunuz, sınav türünüz ve zorluk düzeyiniz.</li>
+            <li>Soru metni ve seçenekler (soru çözme özelliğinde).</li>
+            <li>Önceki konuşma özeti (AI Koç bağlamı).</li>
+            <li>Dil tercihiniz (Türkçe / İngilizce).</li>
+        </ul>
+        <div class="info-box">
+            <strong>Veri Koruma Önlemi:</strong> AI yanıtlarında telefon numaraları, e-posta adresleri ve 11 haneli sayısal diziler otomatik olarak maskelenir. Ham mesaj içerikleri üçüncü taraf sunucularda kalıcı olarak saklanmaz.
+        </div>
+        <div class="warning-box">
+            <strong>Yasal Uyarı:</strong> AI tarafından üretilen içerikler tavsiye niteliğindedir. Taktik, belirli bir sınav puanı veya başarı sonucu garanti etmez.
+        </div>
+
+        <h3>2.4. Kullanıcı Tarafından Yüklenen İçerikler</h3>
+        <ul>
+            <li><strong>Fotoğraf / Görüntü:</strong> Profil fotoğrafı veya soru çözme özelliği için kamera ya da galeriden seçilen görseller Firebase Storage'a yüklenir.</li>
+            <li><strong>Metin İçerikleri:</strong> Oluşturduğunuz zihin haritaları, kaydedilen çözümler ve notlar.</li>
+            <li><strong>Ses Dosyaları:</strong> AI tarafından oluşturulan podcast içerikleri Firebase Storage'da saklanır.</li>
+        </ul>
+
+        <h3>2.5. Herkese Açık Profil Verileri</h3>
+        <p>Sosyal özellikler ve liderlik tablosu nedeniyle aşağıdaki bilgileriniz diğer kullanıcılar tarafından görülebilir:</p>
+        <ul>
+            <li>Kullanıcı adı ve avatar.</li>
+            <li>Hazırlandığınız sınav kategorisi.</li>
+            <li>Premium üyelik durumu.</li>
+            <li>Takipçi / takip edilen sayıları.</li>
+            <li>Toplam çözülen soru, net skoru, streak, bağlılık puanı ve rozetler.</li>
+        </ul>
+        <div class="warning-box">
+            <strong>Dikkat:</strong> Herkese açık profil verileri uygulama içinde aranabilir ve görüntülenebilir. Bu bilgilerin görünür olmasını istemiyorsanız hesabınızı silebilirsiniz.
+        </div>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>3. VERİLERİN İŞLENME AMAÇLARI VE HUKUKİ DAYANAK</h2>
+        <!-- ─────────────────────────────────────── -->
+        <table>
+            <thead>
+                <tr>
+                    <th>İşleme Amacı</th>
+                    <th>İlgili Veri Kategorisi</th>
+                    <th>Hukuki Dayanak (KVKK m.5)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Hesap oluşturma ve kimlik doğrulama</td>
+                    <td>Ad, e-posta, şifre, giriş yöntemi</td>
+                    <td>Sözleşmenin ifası (m.5/2-c)</td>
+                </tr>
+                <tr>
+                    <td>Kişiselleştirilmiş öğrenme hizmeti sunma</td>
+                    <td>Akademik performans, hedef, zorluk faktörü</td>
+                    <td>Sözleşmenin ifası (m.5/2-c)</td>
+                </tr>
+                <tr>
+                    <td>AI destekli içerik üretimi (soru çözme, atölye, podcast)</td>
+                    <td>Konu, sınav türü, soru içeriği</td>
+                    <td>Sözleşmenin ifası (m.5/2-c)</td>
+                </tr>
+                <tr>
+                    <td>Sosyal özellikler ve liderlik tablosu</td>
+                    <td>Herkese açık profil verileri, takip listesi</td>
+                    <td>Sözleşmenin ifası (m.5/2-c) / Meşru menfaat (m.5/2-f)</td>
+                </tr>
+                <tr>
+                    <td>Abonelik ve ödeme yönetimi</td>
+                    <td>Premium durumu, abonelik geçmişi</td>
+                    <td>Sözleşmenin ifası (m.5/2-c)</td>
+                </tr>
+                <tr>
+                    <td>Anlık bildirim gönderimi</td>
+                    <td>FCM tokeni</td>
+                    <td>Açık rıza (m.5/1)</td>
+                </tr>
+                <tr>
+                    <td>Güvenlik doğrulaması (Firebase App Check)</td>
+                    <td>Anonim cihaz doğrulama verisi</td>
+                    <td>Meşru menfaat (m.5/2-f)</td>
+                </tr>
+                <tr>
+                    <td>Uygulama stabilitesi ve hata ayıklama</td>
+                    <td>Crashlytics kilitlenme raporu</td>
+                    <td>Meşru menfaat (m.5/2-f)</td>
+                </tr>
+                <tr>
+                    <td>Kullanım analizi ve hizmet geliştirme</td>
+                    <td>Firebase Analytics olayları, ekran görüntülemeleri</td>
+                    <td>Meşru menfaat (m.5/2-f)</td>
+                </tr>
+                <tr>
+                    <td>Uygulama mağazası değerlendirme daveti</td>
+                    <td>Oturum aktivitesi (tetikleyici)</td>
+                    <td>Meşru menfaat (m.5/2-f)</td>
+                </tr>
+                <tr>
+                    <td>iOS uygulama takibi (ATT)</td>
+                    <td>Reklam tanımlayıcısı (IDFA) — yalnızca onay verilirse</td>
+                    <td>Açık rıza (m.5/1)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="info-box">
+            <strong>Otomatik Karar Verme:</strong> Uygulama, akademik performansınıza dayalı olarak zorluk faktörünüzü otomatik ayarlar ve kişiselleştirilmiş içerik önerileri sunar. Bu işlem tamamen tavsiye niteliğindedir; herhangi bir hukuki sonuç doğurmaz ve istediğiniz zaman hesabınızı silerek sona erdirebilirsiniz.
+        </div>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>4. TALEP EDİLEN İZİNLER</h2>
+        <!-- ─────────────────────────────────────── -->
+
+        <h3>Android İzinleri</h3>
+        <ul>
+            <li><strong>INTERNET:</strong> Veri senkronizasyonu ve AI hizmetleri için ağ erişimi.</li>
+            <li><strong>POST_NOTIFICATIONS:</strong> Anlık bildirim göndermek için (Android 13+, kullanıcı onayı gerektirir).</li>
+            <li><strong>WAKE_LOCK:</strong> Pomodoro/odak seansı sırasında ekranın kararmamasını engellemek için.</li>
+            <li><strong>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK:</strong> Arka planda podcast ses dosyalarını oynatmak için.</li>
+        </ul>
+
+        <h3>iOS İzinleri</h3>
+        <ul>
+            <li><strong>Kamera:</strong> Soru fotoğrafı çekip AI ile çözmek için.</li>
+            <li><strong>Fotoğraf Kütüphanesi:</strong> Galeriden içerik seçmek veya profil fotoğrafı yüklemek için.</li>
+            <li><strong>Bildirimler:</strong> Çalışma hatırlatıcıları ve önemli güncellemeler için.</li>
+            <li><strong>Uygulama Takibi (ATT):</strong> Kullanım istatistiklerinin iyileştirilmesi amacıyla; onay vermemek uygulamanın işlevselliğini etkilemez.</li>
+            <li><strong>Arka Plan Güncelleme ve Uzak Bildirim:</strong> Anlık bildirim alınabilmesi için.</li>
+        </ul>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>5. KULLANILAN ÜÇÜNCÜ TARAF HİZMETLER VE VERİ AKTARIMI</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>Kişisel verileriniz, yalnızca hizmetin yürütülmesi için gerekli olduğu ölçüde aşağıdaki üçüncü taraflarla paylaşılır:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hizmet Sağlayıcı</th>
+                    <th>Kullanılan Firebase / SDK</th>
+                    <th>Aktarılan Veriler ve Amaç</th>
+                    <th>Sunucu Konumu</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase Authentication</td>
+                    <td>E-posta, şifre (hashlenerek), Google/Apple OAuth tokenleri — kimlik doğrulama.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Cloud Firestore</td>
+                    <td>Tüm kullanıcı verileri, aktivite kayıtları, sosyal bağlantılar, öğrenme istatistikleri.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase Storage</td>
+                    <td>Yüklenen görseller ve AI üretimli ses (podcast) dosyaları.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Cloud Functions</td>
+                    <td>AI işlemleri, abonelik doğrulama, bildirim gönderimi, kullanıcı silme, moderasyon.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase Cloud Messaging</td>
+                    <td>FCM tokeni — anlık bildirim iletimi.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase Analytics</td>
+                    <td>Ekran görüntülemeleri, oturum olayları, özellik kullanım istatistikleri (anonim).</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase Crashlytics</td>
+                    <td>Kilitlenme raporları: hata türü, yığın izi, cihaz bilgisi — hata ayıklama.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Firebase App Check</td>
+                    <td>Play Integrity (Android) / DeviceCheck (iOS) — yetkisiz API erişimini engelleme. Kişisel veri aktarılmaz.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Gemini API</td>
+                    <td>Soru içeriği, konu, sınav türü, konuşma bağlamı — AI içerik üretimi.</td>
+                    <td>ABD / AB</td>
+                </tr>
+                <tr>
+                    <td><strong>RevenueCat Inc.</strong></td>
+                    <td>purchases_flutter SDK</td>
+                    <td>Premium abonelik durumu, satın alım geçmişi. <em>Ödeme kart bilgileri RevenueCat veya tarafımızca görülmez; doğrudan Google Play / App Store tarafından işlenir.</em></td>
+                    <td>ABD</td>
+                </tr>
+                <tr>
+                    <td><strong>Apple Inc.</strong></td>
+                    <td>Sign in with Apple</td>
+                    <td>Ad, soyad, e-posta (isteğe bağlı maskeleme) — kimlik doğrulama.</td>
+                    <td>ABD</td>
+                </tr>
+                <tr>
+                    <td><strong>Google LLC</strong></td>
+                    <td>Google Sign-In</td>
+                    <td>Google hesap adı ve e-postası — kimlik doğrulama.</td>
+                    <td>ABD / AB</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>
+            Sunucu konumları nedeniyle verileriniz Türkiye dışına (özellikle ABD ve AB) aktarılmaktadır. Uygulamayı kullanarak bu aktarımı kabul etmiş sayılırsınız. Söz konusu aktarımlar KVKK m.9 kapsamında değerlendirilmekte olup gerekli teknik ve idari tedbirler alınmaktadır.
+        </p>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>6. VERİ SAKLAMA</h2>
+        <!-- ─────────────────────────────────────── -->
+
+        <h3>6.1. Bulut Depolama</h3>
+        <ul>
+            <li><strong>Firestore:</strong> Kullanıcı profili, aktivite kayıtları, öğrenme verileri, sosyal bağlantılar, raporlar — hesap aktif olduğu sürece saklanır.</li>
+            <li><strong>Firebase Storage:</strong> Yüklenen görseller ve podcast ses dosyaları — hesap aktif olduğu sürece saklanır.</li>
+        </ul>
+
+        <h3>6.2. Cihaz Üzerinde Yerel Depolama</h3>
+        <ul>
+            <li><strong>Hive Veritabanı:</strong> Kaydedilen çözümler hafif yerel önbellekte tutulur; hassas kişisel veri içermez.</li>
+            <li><strong>Shared Preferences:</strong> Uygulama tercihleri ve küçük ayar değerleri (oturum tokeni değil).</li>
+            <li>Kimlik doğrulama tokenleri Firebase Auth SDK tarafından güvenli sistem depolarında yönetilir; uygulama doğrudan erişmez.</li>
+        </ul>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>7. HESAP SİLME VE VERİ KALDIRILMASI</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>
+            Hesabınızı sildiğinizde tüm kişisel verileriniz (profil, aktivite geçmişi, yüklenen içerikler, sosyal bağlantılar ve AI etkileşim özetleri) en geç <strong>30 gün</strong> içinde sistemlerimizden kalıcı olarak kaldırılır.
+        </p>
+        <ul>
+            <li><strong>Uygulama üzerinden:</strong> <em>Ayarlar &gt; Hesabı Sil</em> seçeneği.</li>
+            <li><strong>E-posta ile:</strong> <a href="mailto:codenzilabs@gmail.com">codenzilabs@gmail.com</a> adresine "Hesap Silme Talebi" başlığıyla yazabilirsiniz.</li>
+        </ul>
+        <div class="info-box">
+            Hesap silme işlemi Firebase Cloud Functions aracılığıyla gerçekleştirilir; Firebase Auth, Firestore, Storage ve üçüncü taraf hizmetlerindeki (RevenueCat) veriler de bu süreçte temizlenir.
+        </div>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>8. VERİ GÜVENLİĞİ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <ul>
+            <li>Veriler Firebase altyapısında aktarım (TLS) ve depolama sırasında şifrelenir.</li>
+            <li>Cihaz kimliği SHA-256 ile hashlenerek geri döndürülemez biçimde saklanır.</li>
+            <li>Firebase App Check (Play Integrity / DeviceCheck) ile yalnızca yetkili uygulama kopyaları API'ye erişebilir.</li>
+            <li>Firebase güvenlik kuralları ile Firestore verilerinize yalnızca hesabınız üzerinden erişilebilir.</li>
+            <li>AI promptlarında telefon numarası ve e-posta maskeleme uygulanır.</li>
+            <li>Günlük ve aylık AI kullanım limitleri ile kötüye kullanım önlenir.</li>
+        </ul>
+        <div class="warning-box">
+            Herhangi bir güvenlik ihlalinden haberdar olursak, etkilenen kullanıcıları yasal süre içinde bilgilendireceğiz.
+        </div>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>9. KVKK KAPSAMINDAKİ HAKLARINIZ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>KVKK'nın 11. maddesi uyarınca aşağıdaki haklara sahipsiniz:</p>
+        <ul>
+            <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme.</li>
+            <li>İşlenen veriler hakkında bilgi talep etme.</li>
+            <li>İşleme amacını ve amaca uygunluğu öğrenme.</li>
+            <li>Yurt içi veya yurt dışında verilerin aktarıldığı üçüncü tarafları öğrenme.</li>
+            <li>Eksik veya yanlış işlenen verilerin düzeltilmesini isteme.</li>
+            <li>KVKK'nın 7. maddesi çerçevesinde verilerin silinmesini veya yok edilmesini isteme.</li>
+            <li>İşleme itiraz etme ve zararın giderilmesini talep etme.</li>
+        </ul>
+        <p>
+            Haklarınızı kullanmak için <a href="mailto:codenzilabs@gmail.com">codenzilabs@gmail.com</a> adresine kimliğinizi doğrulayacak bilgileri içeren bir e-posta gönderebilirsiniz. Talepler <strong>en geç 30 gün</strong> içinde ücretsiz yanıtlanır.
+        </p>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>10. ÇEREZLER VE BENZERİ İZLEME TEKNOLOJİLERİ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>
+            Uygulamamız bir web sitesi olmadığından geleneksel çerez kullanmaz. Ancak aşağıdaki yerel tanımlayıcılar kullanılmaktadır:
+        </p>
+        <ul>
+            <li><strong>Firebase Analytics Oturum Tanımlayıcısı:</strong> Kullanım analizleri için anonim oturum kimliği.</li>
+            <li><strong>iOS IDFA (Advertising Identifier):</strong> Yalnızca App Tracking Transparency (ATT) izni verilmesi durumunda kullanılır; izin verilmezse devre dışı kalır.</li>
+            <li><strong>Shared Preferences / Hive:</strong> Uygulama tercihlerini cihazda yerel olarak saklar; sunucuya iletilmez.</li>
+        </ul>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>11. ÇOCUKLARIN GİZLİLİĞİ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>
+            Uygulamamız 13 yaşın altındaki çocuklara yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamayız. 13 yaş altı bir çocuğun veri sağladığını fark edersek ilgili verileri derhal sileriz. Bir ebeveynisiniz ve çocuğunuzun veri sağladığını düşünüyorsanız lütfen bizimle iletişime geçin.
+        </p>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>12. POLİTİKA DEĞİŞİKLİKLERİ</h2>
+        <!-- ─────────────────────────────────────── -->
+        <p>
+            Bu Gizlilik Politikası periyodik olarak güncellenebilir. Önemli değişiklikler uygulama içi bildirim veya e-posta yoluyla size duyurulacaktır. Güncel politika her zaman bu sayfada yayımlanır; sayfanın üst kısmındaki "Son Güncelleme" tarihini kontrol edebilirsiniz. Değişikliklerden sonra uygulamayı kullanmaya devam etmeniz güncel politikayı kabul ettiğiniz anlamına gelir.
+        </p>
+
+        <!-- ─────────────────────────────────────── -->
+        <h2>13. İLETİŞİM</h2>
+        <!-- ─────────────────────────────────────── -->
+        <div class="contact-info">
+            <p>Bu politika veya kişisel verileriniz hakkındaki her türlü sorunuz için:</p>
+            <p>
+                <strong>Codenzi Labs</strong><br>
+                <strong>E-posta:</strong> <a href="mailto:codenzilabs@gmail.com">codenzilabs@gmail.com</a>
+            </p>
+            <p style="font-size:0.85em; color:#718096; margin-top:12px;">
+                Veri sorumlusu sıfatıyla tarafımıza yöneltilen KVKK başvuruları, kimliğinizin doğrulanmasının ardından en geç 30 gün içinde yanıtlanır.
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
